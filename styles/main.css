@@ -1,0 +1,138 @@
+/* Глобальные стили и лейаут */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Titillium Web', sans-serif;
+    background-color: #0a0a0a;
+    color: #ffffff;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.app {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Хедер */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 100%);
+    border-radius: 12px;
+    border-left: 4px solid #E10600;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.header__title {
+    font-family: 'Racing Sans One', cursive;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+
+.header__accent {
+    color: #E10600;
+    text-shadow: 0 0 10px rgba(225, 6, 0, 0.3);
+}
+
+.header__controls {
+    display: flex;
+    gap: 12px;
+}
+
+/* Кнопки */
+.btn {
+    padding: 10px 20px;
+    font-family: 'Titillium Web', sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn--primary {
+    background-color: #E10600;
+    color: white;
+    box-shadow: 0 2px 8px rgba(225, 6, 0, 0.3);
+}
+
+.btn--primary:hover {
+    background-color: #ff0800;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(225, 6, 0, 0.5);
+}
+
+.btn--small {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    background-color: #333;
+    color: #fff;
+}
+
+.btn--small:hover {
+    background-color: #444;
+}
+
+.btn--close {
+    background-color: transparent;
+    color: #999;
+    padding: 5px;
+}
+
+.btn--close:hover {
+    color: #E10600;
+    background-color: transparent;
+}
+
+/* Дашборд (сетка виджетов) */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+    padding: 10px 0;
+}
+
+/* Состояния загрузки и ошибок */
+.loading {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-style: italic;
+}
+
+.loading::after {
+    content: '';
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+    border: 2px solid #E10600;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.error-message {
+    color: #E10600;
+    padding: 10px;
+    text-align: center;
+    background-color: rgba(225, 6, 0, 0.1);
+    border-radius: 4px;
+    margin: 10px 0;
+}

@@ -1,0 +1,151 @@
+/* Базовый класс для всех виджетов */
+.widget {
+    background-color: #1E1E1E;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid #333;
+    display: flex;
+    flex-direction: column;
+}
+
+.widget:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.4);
+    border-color: #E10600;
+}
+
+.widget__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #252525;
+    border-bottom: 1px solid #333;
+}
+
+.widget__title {
+    font-family: 'Racing Sans One', cursive;
+    font-size: 1.2rem;
+    color: #E10600;
+    letter-spacing: 0.5px;
+}
+
+.widget__controls {
+    display: flex;
+    gap: 8px;
+}
+
+.widget__content {
+    padding: 20px;
+    flex: 1;
+}
+
+.widget__footer {
+    padding: 15px 20px;
+    background-color: #252525;
+    border-top: 1px solid #333;
+}
+
+/* Session Result Widget */
+.session-list {
+    list-style: none;
+}
+
+.session-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #333;
+    transition: background-color 0.2s;
+}
+
+.session-item:hover {
+    background-color: #2a2a2a;
+}
+
+.session-item__position {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #E10600;
+    width: 40px;
+    text-align: center;
+}
+
+.session-item__driver {
+    flex: 1;
+    margin-left: 10px;
+}
+
+.session-item__name {
+    font-weight: 600;
+}
+
+.session-item__team {
+    font-size: 0.85rem;
+    color: #999;
+}
+
+.session-item__time {
+    font-family: monospace;
+    font-size: 1.1rem;
+    color: #fff;
+}
+
+/* Best Lap Widget */
+.bestlap-info {
+    text-align: center;
+}
+
+.bestlap-driver {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #E10600;
+    margin-bottom: 10px;
+}
+
+.bestlap-time {
+    font-family: monospace;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 15px 0;
+    padding: 15px;
+    background-color: #0a0a0a;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+.bestlap-lap {
+    color: #999;
+    font-size: 1rem;
+}
+
+.bestlap-refresh {
+    margin-top: 20px;
+}
+
+
+/* Селектор сессии (для виджетов с API) */
+.session-selector {
+    margin-bottom: 20px;
+}
+
+.session-select {
+    width: 100%;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 4px;
+    font-family: 'Titillium Web', sans-serif;
+}
+
+.session-select:focus {
+    outline: none;
+    border-color: #E10600;
+}
+
+.session-select option {
+    background-color: #1E1E1E;
+}

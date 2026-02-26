@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Historical Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <h1 class="header__title">
+                <span class="header__accent">F1</span> Historical Session Dashboard
+            </h1>
+            <div class="header__controls">
+                <button class="btn btn--primary" data-action="add-session">+ Session Result</button>
+                <button class="btn btn--primary" data-action="add-bestlap">+ Best Lap</button>
+            </div>
+        </header>
+        
+        <main class="dashboard" id="dashboard">
+            <!-- Виджеты будут добавляться сюда динамически -->
+        </main>
+    </div>
+    
+    <script type="module" src="main.js"></script>
+</body>
+</html>
